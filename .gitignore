@@ -1,5 +1,7 @@
-node_modules/
-client/node_modules/
-client/dist/
-.env
-.DS_Store
+node_modules
+/dist
+/.env
+/server/.env
+/client/.env
+/admin/.env
+/server/data/
